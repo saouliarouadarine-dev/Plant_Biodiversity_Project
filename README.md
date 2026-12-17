@@ -49,4 +49,4 @@ jupyter notebook notebooks/analyse.ipynb
 ```
 
 ## Auteur
-saouli lyna - TP1 Recherche reproductible
+saouli lyna ET makhloufi manar - TP1 Recherche reproductible
